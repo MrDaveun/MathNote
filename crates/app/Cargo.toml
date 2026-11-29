@@ -1,0 +1,11 @@
+[package]
+name = "mathnote-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+eframe = { workspace = true }
+egui = { workspace = true }
+egui_plot = { workspace = true }
+mathnote-core = { path = "../core" }
+rfd = { workspace = true }

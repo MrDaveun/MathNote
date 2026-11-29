@@ -1,0 +1,9 @@
+[package]
+name = "mathnote-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+quick-xml = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
